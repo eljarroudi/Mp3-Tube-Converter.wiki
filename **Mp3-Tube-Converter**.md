@@ -1,4 +1,3 @@
-**Mp3 Tube Converter**
 
 * permission.READ_EXTERNAL_STORAGE
           Allows an application to read from external storage.
